@@ -24,7 +24,7 @@ dns:
     respect-rules: true
     prefer-h3: false
     default-nameserver: [223.5.5.5, 119.29.29.29]
-    nameserver: ['https://dns.cloudflare.com/dns-query#奶云 MilkCloud', 'https://dns.google/dns-query#奶云 MilkCloud']
+    nameserver: ['https://dns.cloudflare.com/dns-query#手动选择', 'https://dns.google/dns-query#手动选择']
     nameserver-policy: { 'rule-set:cn,private': ['https://doh.pub/dns-query', 'https://dns.alidns.com/dns-query'], saas.sin.fan: ['https://doh.pub/dns-query', 'https://dns.alidns.com/dns-query'], 6.6rguyesfdhvbz.uk: ['https://doh.pub/dns-query', 'https://dns.alidns.com/dns-query'], 5.6rguyesfdhvbz.uk: ['https://doh.pub/dns-query', 'https://dns.alidns.com/dns-query'], cdn-k3fqa.6rguyesfdhvbz.uk: ['https://doh.pub/dns-query', 'https://dns.alidns.com/dns-query'], edge-p2rtx.6rguyesfdhvbz.uk: ['https://doh.pub/dns-query', 'https://dns.alidns.com/dns-query'], media-t4hjc.6rguyesfdhvbz.uk: ['https://doh.pub/dns-query', 'https://dns.alidns.com/dns-query'] }
     proxy-server-nameserver: ['https://doh.pub/dns-query', 'https://dns.alidns.com/dns-query']
     direct-nameserver: ['https://doh.pub/dns-query', 'https://dns.alidns.com/dns-query']
